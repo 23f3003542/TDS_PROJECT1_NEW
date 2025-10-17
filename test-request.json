@@ -1,0 +1,13 @@
+{
+  "email": "test@example.com",
+  "secret": "dev-secret-123",
+  "task": "test-task-001",
+  "round": 1,
+  "nonce": "test-nonce-001",
+  "brief": "Create a simple HTML page with a welcome message, styled with CSS, that says 'Hello World' in the center of the page with a blue background.",
+  "evaluation_url": "https://httpbin.org/post",
+  "checks": [
+    "Must display 'Hello World'",
+    "Must have blue background"
+  ]
+}
